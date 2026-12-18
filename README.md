@@ -5,258 +5,146 @@
 - [Statera Library Portal](https://statera-library.github.io/)
 <!-- PAI-SG-LINKS:END -->
 
-# Statera Working Group — Physical AI Knowledge Initiative
+# Volume 07 — AI for Industry
 
 > **Repository Status: Manuscript Upload in Progress**  
 > The manuscript and technical materials for this repository are currently being prepared and uploaded. Please check back for updates.
 
+## About This Volume
+
+**AI for Industry** studies how artificial intelligence moves from research models into clinical services, laboratories, financial operations, factories, logistics networks, retail platforms, agriculture, cities, transportation, education, creative production, scientific research, and commercial products. A useful application must do more than perform well on a benchmark. It must fit a specific workflow, operate with dependable data, satisfy applicable constraints, and produce measurable outcomes for people and organizations. This volume therefore connects AI methods with domain knowledge, engineering integration, safety, governance, and economic viability.
+
+Each industry presents a different combination of error costs, temporal dynamics, physical conditions, regulatory obligations, user expectations, and available feedback. A model that improves image classification may still be unsuitable for clinical decisions; an accurate demand forecast may not reduce inventory without a usable planning process; and successful robot navigation may not improve warehouse throughput unless traffic management and exception handling are designed together. The chapters encourage explicit baselines, realistic pilots, evidence from deployment, and ongoing monitoring rather than assuming transfer from laboratory metrics.
+
+**Chapter 01 — Healthcare AI.** Clinical prediction, imaging, decision support, and workflow integration are examined alongside dataset shift, patient privacy, clinical validation, human oversight, and post-deployment monitoring. 
+
+**Chapter 02 — Drug Discovery.** AI-assisted discovery is traced from molecular representations and target identification through virtual screening, generative chemistry, structure modeling, and experimental prioritization. 
+
+**Chapter 03 — Finance AI.** Fraud detection, credit assessment, risk forecasting, market analytics, and financial operations illustrate AI in regulated and rapidly changing environments. Data leakage, drift, explainability, fairness, security, and auditability are considered together with financial and operational objectives.
+
+**Chapter 04 — Manufacturing AI.** Industrial vision, predictive maintenance, quality control, process optimization, and scheduling are connected to measurable production constraints. 
+
+**Chapter 05 — Smart Factory.** Smart factories connect machines, industrial networks, OT/IT infrastructure, digital twins, shop-floor data, and intelligent control. 
+
+**Chapter 06 — Autonomous Logistics.** Warehouse automation, picking, inventory management, AMRs, routing, fleet coordination, and last-mile operations are considered as end-to-end logistics systems. Throughput, congestion, charging, safety, uptime, labor interaction, and exception handling determine value more reliably than isolated navigation demonstrations.
+
+**Chapter 07 — Retail AI.** Demand forecasting, stock availability, pricing support, store analytics, customer service, and supply-chain planning demonstrate retail applications. 
+
+**Chapter 08 — Recommendation Systems.** Candidate retrieval, ranking, user and item representations, sequential behavior, and exploration are studied as systems that shape user decisions. 
+
+**Chapter 09 — Agricultural AI.** Crop health monitoring, precision application, yield estimation, agricultural robotics, and farm decision support are examined under seasonal and geographic variation. Remote sensing, soil and weather data, field constraints, equipment reliability, and sustainability indicators shape realistic deployment.
+
+**Chapter 10 — Smart Cities.** Urban AI integrates transportation, infrastructure monitoring, resource optimization, environmental sensing, and public-service planning. 
+
+**Chapter 11 — Transportation AI.** Demand prediction, traffic management, network optimization, maintenance planning, and multimodal mobility services show how AI operates across transportation networks. 
+
+**Chapter 12 — Autonomous Driving.** The autonomous-driving stack is examined through sensing, localization, prediction, planning, control, simulation, and fleet operations. Distribution shift, edge cases, real-time compute, operational design domains, safety validation, and clear fallback behavior are essential to interpreting performance claims.
+
+**Chapter 13 — Defense AI.** Defense-related AI is discussed at the level of decision support, logistics, maintenance, situational awareness, cybersecurity, and governance. 
+
+**Chapter 14 — Cybersecurity AI.** Threat detection, anomaly analysis, vulnerability prioritization, incident triage, and secure operations are linked to adversarial adaptation. 
+
+**Chapter 15 — Search and Ranking.** Information retrieval is presented as a pipeline of indexing, candidate generation, semantic search, reranking, and quality measurement. The discussion relates relevance to freshness, latency, bias, feedback effects, provenance, and user intent across enterprise and public information systems.
+
+**Chapter 16 — Education AI.** Personalized instruction, tutoring, formative assessment, accessibility support, and teacher workflows are explored as educational tools rather than replacements for educators. 
+
+**Chapter 17 — Creative AI.** Generative tools for writing, design, images, audio, and production workflows demonstrate human–AI co-creation. 
+
+**Chapter 18 — Gaming AI.** Game agents, procedural content, adaptive difficulty, testing, personalization, and simulation-based learning illustrate AI in interactive environments. Player agency, balance, reproducibility, latency, moderation, and commercial design constraints influence successful integration.
+
+**Chapter 19 — Social Media AI.** Feed ranking, moderation, trend detection, content analysis, and generative assistance are studied as large-scale socio-technical systems. 
+
+**Chapter 20 — Scientific AI.** AI for scientific discovery spans experimental design, simulation surrogates, data interpretation, inverse problems, and hypothesis generation. 
+
+**Chapter 21 — Robotics for Industry.** Industrial robots, collaborative manipulators, mobile robots, inspection systems, and embodied AI connect perception to physical work. Integration must account for sensor timing, calibration, payload, kinematics, planning, deterministic control, safety interlocks, human interaction, and maintainability.
+
+**Chapter 22 — AI Startups and Business.** AI venture design is considered through problem selection, differentiation, data rights, technical feasibility, distribution, pricing, and customer integration. 
+
+**Chapter 23 — AI Product Development.** Product development connects user research, data readiness, model selection, evaluation, human-in-the-loop design, release controls, and monitoring. 
+
+**Chapter 24 — Real-World AI Case Studies.** Representative deployments are interpreted through objectives, data conditions, baselines, integration choices, measured results, limitations, and failure analysis. Case studies should distinguish reported outcomes from unverified claims and identify what can transfer to other organizations.
+
+**Chapter 25 — The AI Economy.** The closing chapter investigates productivity, capital and compute intensity, workforce transitions, market concentration, infrastructure costs, and distribution of AI benefits. 
+
+Across these 25 chapters, the recurring approach is to define a real industry problem, identify affected stakeholders, establish a baseline, evaluate representative data and failure cases, test workflow integration, and quantify benefit alongside operational and social risk. The **Physical AI Spider Grid (PAI-SG)** offers a conceptual architecture for connecting time-sensitive edge execution, organizational AI infrastructure, and cloud-scale research; it does not by itself validate an application or establish regulatory compliance. The material is an educational technical reference, and specific systems require independent assessment before production use.
+
+---
+
+## Chapter Directory
+
+- [Chapter 01 — Healthcare AI](Chapter_01_Healthcare_AI/)
+- [Chapter 02 — Drug Discovery](Chapter_02_Drug_Discovery/)
+- [Chapter 03 — Finance AI](Chapter_03_Finance_AI/)
+- [Chapter 04 — Manufacturing AI](Chapter_04_Manufacturing_AI/)
+- [Chapter 05 — Smart Factory](Chapter_05_Smart_Factory/)
+- [Chapter 06 — Autonomous Logistics](Chapter_06_Autonomous_Logistics/)
+- [Chapter 07 — Retail AI](Chapter_07_Retail_AI/)
+- [Chapter 08 — Recommendation Systems](Chapter_08_Recommendation_Systems/)
+- [Chapter 09 — Agricultural AI](Chapter_09_Agricultural_AI/)
+- [Chapter 10 — Smart Cities](Chapter_10_Smart_Cities/)
+- [Chapter 11 — Transportation AI](Chapter_11_Transportation_AI/)
+- [Chapter 12 — Autonomous Driving](Chapter_12_Autonomous_Driving/)
+- [Chapter 13 — Defense AI](Chapter_13_Defense_AI/)
+- [Chapter 14 — Cybersecurity AI](Chapter_14_Cybersecurity_AI/)
+- [Chapter 15 — Search and Ranking](Chapter_15_Search_and_Ranking/)
+- [Chapter 16 — Education AI](Chapter_16_Education_AI/)
+- [Chapter 17 — Creative AI](Chapter_17_Creative_AI/)
+- [Chapter 18 — Gaming AI](Chapter_18_Gaming_AI/)
+- [Chapter 19 — Social Media AI](Chapter_19_Social_Media_AI/)
+- [Chapter 20 — Scientific AI](Chapter_20_Scientific_AI/)
+- [Chapter 21 — Robotics for Industry](Chapter_21_Robotics_for_Industry/)
+- [Chapter 22 — AI Startups and Business](Chapter_22_AI_Startups_and_Business/)
+- [Chapter 23 — AI Product Development](Chapter_23_AI_Product_Development/)
+- [Chapter 24 — Real-World AI Case Studies](Chapter_24_Real_World_AI_Case_Studies/)
+- [Chapter 25 — The AI Economy](Chapter_25_The_AI_Economy/)
+
+---
+
+# Statera Working Group — Physical AI Knowledge Initiative
 
 ## About This Working Group
 
-The Statera Working Group is an open technical knowledge initiative dedicated to building a systematic body of knowledge around **Physical AI, autonomous robotics, embodied intelligence, robot software, AI infrastructure, and intelligent mobility systems**.
-
-The repositories maintained under this organization are primarily structured as technical manuscripts, reference architectures, engineering studies, and conceptual books intended to explore the technologies required for the next generation of Physical AI systems.
-
-This initiative is led by **Richard Minsoo Go, Head of AI at Hills Robotics**, with a particular focus on connecting artificial intelligence research with deployable physical systems.
-
-Our objective extends beyond conventional robotics. We are exploring architectures in which robots become intelligent physical agents connected through Edge AI, On-Premise AI, foundation models, world models, simulation environments, data infrastructure, fleet intelligence, and enterprise systems.
+The **Statera Working Group** is a technical knowledge initiative supporting research, documentation, and engineering collaboration in artificial intelligence, Physical AI, intelligent robotics, and autonomous systems. Its repositories contain educational manuscripts, reference architectures, and engineering studies. Architectural examples, performance estimates, and technology roadmaps should be validated for a specific workload and environment before production use.
 
 ---
 
-## Hills Robotics
-
-**Hills Robotics** is a robotics technology company based in the Pangyo technology ecosystem in South Korea.
-
-The company originated from autonomous indoor mobile robotics and has developed technologies for autonomous navigation, intelligent mobile robots, robot management systems, and multi-robot operation.
-
-Our current technology roadmap extends significantly beyond conventional indoor AMRs.
-
-We are developing **high-performance autonomous robotic platforms capable of operating in outdoor and complex real-world environments**, where perception, localization, planning, control, multi-sensor fusion, real-time AI inference, safety, and fleet intelligence must operate as an integrated system.
-
-Hills Robotics is a startup with a compact engineering organization. Rather than attempting to compete through manufacturing scale alone, our strategy is to build highly integrated Physical AI architectures capable of connecting robotics, artificial intelligence, data infrastructure, and real-world business operations.
-
-Official Website:
-
-https://hillslogis.com/
-
----
-
-## Physical AI Spider Grid (PASG)
+## Physical AI Spider Grid (PAI-SG)
 
 ![Physical AI Spider Grid](assets/Spider_Grid.png)
 
-The **Physical AI Spider Grid (PASG)** represents our architectural vision for connecting autonomous machines, Edge AI, On-Premise AI, Cloud AI, mobility platforms, and enterprise intelligence into a unified Physical AI ecosystem.
-
-The architecture is designed around three major intelligence layers.
-
-**Edge AI** provides real-time intelligence directly on autonomous machines. Perception, sensor fusion, localization, mapping, planning, control, safety, and real-time inference are executed as close as possible to the physical system.
-
-**On-Premise AI** provides collective intelligence across robots and operational environments. High-performance GPU computing, data lakes, digital twins, simulation, training, fleet orchestration, robot management systems, and enterprise integration can be consolidated into what we describe as an **Intelligence Cabinet**.
-
-**Cloud AI** extends the architecture toward foundation models, global learning, cross-domain knowledge, large-scale model development, and distributed intelligence.
-
-The objective is not merely to build another generation of mobile robots.
-
-We intend to push **Edge AI and On-Premise AI toward the practical frontier of contemporary artificial intelligence**, while maintaining the deterministic control, reliability, safety, latency, and operational constraints required by real physical systems.
-
-Physical AI becomes substantially more valuable when intelligence is connected to actual business problems. Therefore, PASG is designed to connect autonomous machines with operational workflows, enterprise systems, data infrastructure, fleet management, simulation, optimization, and business decision processes.
-
-The result is an architecture in which AI does not simply analyze the physical world. It can **perceive, understand, decide, coordinate, act, learn, and continuously improve within it.**
-
----
-
-## Beyond Conventional Mobile Robots
-
-The robotic systems currently under development at Hills Robotics should not be understood simply as conventional mobility robots.
-
-Our direction includes **high-performance autonomous outdoor robotic platforms** designed for demanding real-world missions and environments.
-
-These systems combine high-performance onboard computing, multi-modal sensing, autonomous navigation, real-time perception, localization, planning, safety systems, and Edge AI. At the infrastructure level, they can be connected to an Intelligence Cabinet providing On-Premise AI, GPU computing, fleet intelligence, data management, digital twins, simulation, training, and operational orchestration.
-
-This creates a distributed intelligence architecture spanning:
-
-**Physical Robot → Edge AI → Physical AI Spider Grid → Intelligence Cabinet / On-Premise AI → Cloud AI → Enterprise & Business Systems**
-
-Some next-generation outdoor autonomous platforms and related technologies are not yet presented on the current Hills Robotics public website.
-
-For information regarding these systems, please contact us directly.
+The **Physical AI Spider Grid (PAI-SG)** is a distributed physical intelligence reference concept within the broader Statera initiative. It connects robot-level **Edge AI** for local sensing and execution, facility-level **On-Premise AI** for collective coordination and experimentation, and **Cloud AI** for broader data services and large-scale learning. AI infrastructure supports these domains through compute scheduling, data engineering, secure networking, observability, model lifecycle management, and operational governance. Time-critical physical safety must remain with properly engineered local systems.
 
 ---
 
 ## Global Collaboration
 
-Hills Robotics is currently participating in multiple projects in Korea and internationally.
-
-We are actively interested in building relationships with organizations that can complement our technology with **global sales networks, distribution channels, system integration capabilities, manufacturing ecosystems, AI infrastructure, robotics technologies, research capabilities, or strategic investment.**
-
-Several technology and business collaborations are already underway. Some partners, projects, system architectures, and commercial programs cannot be publicly disclosed because they are subject to confidentiality and business agreements.
-
-We believe that the emerging Physical AI ecosystem cannot be built by a single company.
-
-It requires a global network connecting robotics companies, AI researchers, semiconductor and computing companies, sensor manufacturers, software developers, universities, system integrators, industrial customers, investors, and global distribution partners.
-
-We have now begun our serious exploration of the **Physical AI frontier**, and we welcome connections with people and organizations who want to build this ecosystem together.
+Researchers, engineers, educators, universities, and industry organizations are welcome to share technical corrections, reproducible measurements, workload profiles, and practical engineering experience. Contributions should respect data provenance, intellectual property, applicable licenses, privacy, security, and safety requirements.
 
 ---
 
 ## Research, Contribution, and Donation
 
-The repositories of the Statera Working Group are intended to contribute to the broader technical discussion around Physical AI.
-
-Researchers, engineers, developers, companies, universities, and independent contributors interested in these subjects are welcome to connect with us.
-
-If you would like to collaborate on Physical AI or autonomous robotics, participate in research or technology development, discuss international business cooperation, propose technology or platform integration, contribute technical knowledge, or support this GitHub knowledge initiative through sponsorship or donation, please contact us.
+This repository supports technical learning and responsible research collaboration. Contributions and voluntary support do not imply certification, endorsement, or guaranteed system performance. Benchmark and deployment claims should identify their hardware, software versions, datasets, test conditions, metrics, and limitations.
 
 ---
 
 ## Contact
 
 **Richard Minsoo Go**  
-Head of AI, Hills Robotics  
 Statera Working Group
 
 **Personal / Research Contact:**  
-gominsoo888@gmail.com
+[gominsoo888@gmail.com](mailto:gominsoo888@gmail.com)
 
-**Hills Robotics / Business Contact:**  
-minsoo.go@hillslogis.com
+**Professional / Business Contact (Hills Robotics):**  
+[minsoo.go@hillslogis.com](mailto:minsoo.go@hillslogis.com)
 
-**Hills Robotics:**  
-https://hillslogis.com/
-
-For inquiries regarding **next-generation outdoor autonomous robotic platforms, Physical AI Spider Grid, Intelligence Cabinet, Edge AI, or On-Premise AI architectures** that are not yet publicly presented on the company website, please contact us directly.
+**LinkedIn:**  
+[Richard Minsoo Go](https://www.linkedin.com/in/richard-minsoo-go-a014b3312/)
 
 ---
 
-**Physical AI Spider Grid (PASG)**  
-*Connecting Physical Intelligence — From Edge to Collective Intelligence — For a Smarter Real World*
-
-**Many Robots · One Intelligence · A Smarter Tomorrow**
-
----
-
-# Statera Working Group — Physical AI 지식 프로젝트
-
-> **저장소 상태: 원고 업로드 진행 중**  
-> 현재 이 저장소의 원고 및 기술 자료를 준비하여 업로드하고 있습니다. 순차적으로 업데이트될 예정입니다.
-
-
-## 워킹 그룹 소개
-
-Statera Working Group은 **피지컬 AI(Physical AI), 자율주행 로보틱스(Autonomous Robotics), 체화 지능(Embodied Intelligence), 로봇 소프트웨어(Robot Software), AI 인프라(AI Infrastructure), 지능형 모빌리티(Intelligent Mobility)**에 관한 체계적인 기술 지식 체계를 구축하기 위한 오픈 기술 지식 프로젝트입니다.
-
-이 GitHub Organization의 저장소들은 차세대 Physical AI 시스템에 필요한 기술을 연구하고 정리하기 위한 기술 원고, 참조 아키텍처(Reference Architecture), 엔지니어링 연구 및 개념서 형태로 구성되고 있습니다.
-
-이 프로젝트는 **Hills Robotics의 Head of AI인 Richard Minsoo Go**가 주도하고 있으며, 인공지능 연구를 실제 물리 시스템에 적용 가능한 기술 구조로 연결하는 것을 중요한 목표로 하고 있습니다.
-
-우리가 연구하는 대상은 기존 로봇 기술에 한정되지 않습니다. 로봇이 엣지 AI(Edge AI), 온프레미스 AI(On-Premise AI), 파운데이션 모델(Foundation Model), 월드 모델(World Model), 시뮬레이션(Simulation), 데이터 인프라(Data Infrastructure), 플릿 인텔리전스(Fleet Intelligence), 기업 시스템(Enterprise System)과 연결된 지능형 물리 에이전트(Intelligent Physical Agent)로 발전하는 구조를 연구하고 있습니다.
-
----
-
-## Hills Robotics
-
-**Hills Robotics**는 대한민국 판교 기술 생태계를 기반으로 활동하는 로보틱스 기술 기업입니다.
-
-회사는 실내 자율주행 모바일 로봇(Autonomous Indoor Mobile Robot)을 기반으로 성장했으며, 자율주행(Autonomous Navigation), 지능형 이동 로봇(Intelligent Mobile Robot), 로봇 관리 시스템(Robot Management System), 다중 로봇 운영(Multi-Robot Operation) 기술을 개발해 왔습니다.
-
-현재 Hills Robotics의 기술 로드맵은 기존 실내 AMR의 범위를 크게 넘어가고 있습니다.
-
-우리는 실외 및 복잡한 실제 환경에서 운용할 수 있는 **고성능 자율주행 로봇 플랫폼(High-Performance Autonomous Robotic Platform)**을 개발하고 있습니다. 이러한 시스템에서는 인지(Perception), 위치추정(Localization), 경로계획(Planning), 제어(Control), 다중 센서 융합(Multi-Sensor Fusion), 실시간 AI 추론(Real-Time AI Inference), 안전(Safety), 플릿 인텔리전스(Fleet Intelligence)가 하나의 통합 시스템으로 동작해야 합니다.
-
-Hills Robotics는 소규모 엔지니어링 조직을 가진 스타트업입니다. 단순한 제조 규모의 경쟁보다는 로보틱스, 인공지능, 데이터 인프라와 실제 비즈니스 운영을 연결하는 고도화된 Physical AI 아키텍처 구축을 중요한 전략으로 추진하고 있습니다.
-
-회사 홈페이지:
-
-https://hillslogis.com/
-
----
-
-## Physical AI Spider Grid (PASG)
-
-![Physical AI Spider Grid](assets/Spider_Grid.png)
-
-**Physical AI Spider Grid(PASG)**는 자율주행 로봇, Edge AI, On-Premise AI, Cloud AI, 모빌리티 플랫폼과 기업 인텔리전스(Enterprise Intelligence)를 하나의 Physical AI 생태계로 연결하기 위한 우리의 아키텍처 비전입니다.
-
-Edge AI에서는 로봇에 직접 탑재된 컴퓨팅 시스템을 기반으로 인지, 센서 융합, 위치추정, 매핑, 경로계획, 제어, 안전 및 실시간 AI 추론을 수행합니다.
-
-On-Premise AI는 여러 로봇과 운영 환경을 연결하는 집단 지능(Collective Intelligence)을 담당합니다. 고성능 GPU 컴퓨팅, 데이터 레이크(Data Lake), 디지털 트윈(Digital Twin), 시뮬레이션, 학습(Training), 플릿 오케스트레이션(Fleet Orchestration), RMS 및 기업 시스템 연동 기능을 우리가 **Intelligence Cabinet**이라고 부르는 구조에 통합할 수 있습니다.
-
-Cloud AI는 이를 파운데이션 모델(Foundation Model), 글로벌 학습(Global Learning), 도메인 간 지식(Cross-Domain Knowledge), 대규모 모델 개발 및 분산 지능(Distributed Intelligence)의 영역으로 확장합니다.
-
-우리의 목표는 단순히 새로운 이동 로봇을 만드는 것이 아닙니다.
-
-우리는 실제 물리 시스템이 요구하는 결정론적 제어(Deterministic Control), 신뢰성(Reliability), 안전(Safety), 지연시간(Latency) 및 운영 제약을 충족하면서 **Edge AI와 On-Premise AI를 현대 인공지능 기술의 실용적 최전선까지 발전시키는 것**을 목표로 합니다.
-
-또한 Physical AI는 실제 비즈니스 문제와 연결될 때 더 큰 가치를 만들 수 있습니다. PASG는 자율 시스템을 운영 워크플로(Operational Workflow), 기업 시스템, 데이터 인프라, 플릿 관리, 시뮬레이션, 최적화 및 비즈니스 의사결정 과정과 연결하도록 설계되고 있습니다.
-
-궁극적으로 AI가 물리 세계를 단순히 분석하는 것을 넘어 **인지하고(Perceive), 이해하고(Understand), 판단하고(Decide), 협업하고(Coordinate), 행동하고(Act), 학습하며(Learn), 지속적으로 개선하는(Continuously Improve)** 구조를 만드는 것이 목표입니다.
-
----
-
-## 기존 모바일 로봇을 넘어
-
-현재 Hills Robotics가 개발하고 있는 로봇 시스템은 일반적인 이동형 로봇만으로 이해해서는 안 됩니다.
-
-우리의 개발 방향에는 실제 환경의 고난도 임무를 수행하기 위한 **고성능 실외 자율주행 로봇 플랫폼(High-Performance Outdoor Autonomous Robotic Platform)**이 포함되어 있습니다.
-
-이러한 시스템은 고성능 온보드 컴퓨팅(Onboard Computing), 다중 센서(Multi-Modal Sensing), 자율주행, 실시간 인지, 위치추정, 경로계획, 안전 시스템 및 Edge AI를 통합합니다. 인프라 계층에서는 Intelligence Cabinet을 통해 On-Premise AI, GPU 컴퓨팅, 플릿 인텔리전스, 데이터 관리, 디지털 트윈, 시뮬레이션, 학습 및 운영 오케스트레이션과 연결될 수 있습니다.
-
-전체 구조는 다음과 같은 분산 지능(Distributed Intelligence) 아키텍처로 발전합니다.
-
-**Physical Robot → Edge AI → Physical AI Spider Grid → Intelligence Cabinet / On-Premise AI → Cloud AI → Enterprise & Business Systems**
-
-현재 Hills Robotics 공식 홈페이지에는 이러한 차세대 실외 자율주행 플랫폼 및 일부 관련 기술이 아직 공개되어 있지 않습니다.
-
-관련 시스템에 대한 자세한 내용은 별도로 문의해 주시기 바랍니다.
-
----
-
-## 글로벌 협업
-
-Hills Robotics는 현재 한국뿐만 아니라 여러 글로벌 프로젝트를 진행하고 있습니다.
-
-특히 **글로벌 판매망(Global Sales Network), 유통 채널(Distribution Channel), 시스템 통합(System Integration), 제조 생태계(Manufacturing Ecosystem), AI 인프라, 로보틱스 기술, 연구 역량 또는 전략적 투자 역량**을 통해 상호 보완할 수 있는 글로벌 파트너와의 협력을 적극적으로 모색하고 있습니다.
-
-현재도 여러 기술 및 비즈니스 협력이 진행되고 있습니다. 다만 일부 파트너, 프로젝트, 시스템 아키텍처 및 상업 프로그램은 기밀유지 및 비즈니스 계약에 따라 공개할 수 없습니다.
-
-Physical AI 생태계는 한 회사만으로 구축할 수 없다고 생각합니다.
-
-로봇 기업, AI 연구자, 반도체 및 컴퓨팅 기업, 센서 제조사, 소프트웨어 개발자, 대학, 시스템 통합 기업, 산업 고객, 투자자 및 글로벌 유통 파트너가 연결되는 국제적인 네트워크가 필요합니다.
-
-우리는 이제 본격적으로 **Physical AI의 새로운 영역을 개척하기 시작했으며**, 이 생태계를 함께 만들어 갈 세계 각국의 기업과 전문가들의 연결을 환영합니다.
-
----
-
-## 연구·기여·후원
-
-Statera Working Group의 저장소들은 Physical AI에 관한 기술적 논의를 확장하고 지식을 축적하는 것을 목적으로 합니다.
-
-관련 분야의 연구자, 엔지니어, 개발자, 기업, 대학 및 독립 기여자의 참여와 교류를 환영합니다.
-
-Physical AI 및 자율주행 로보틱스 공동개발, 연구 협력, 글로벌 사업 협력, 기술 및 플랫폼 통합, GitHub 기술자료 기여 또는 본 GitHub 지식 프로젝트에 대한 후원 및 Donation에 관심이 있다면 연락해 주시기 바랍니다.
-
----
-
-## Contact
-
-**Richard Minsoo Go**  
-Head of AI, Hills Robotics  
-Statera Working Group
-
-**개인 / 연구 연락처:**  
-gominsoo888@gmail.com
-
-**Hills Robotics / 비즈니스 연락처:**  
-minsoo.go@hillslogis.com
-
-**Hills Robotics:**  
-https://hillslogis.com/
-
-현재 회사 홈페이지에 공개되지 않은 **차세대 실외 자율주행 로봇 플랫폼, Physical AI Spider Grid, Intelligence Cabinet, Edge AI 및 On-Premise AI 아키텍처**와 관련한 문의는 별도로 연락해 주시기 바랍니다.
-
----
-
-**Physical AI Spider Grid (PASG)**  
+**Physical AI Spider Grid (PAI-SG)**  
 *Connecting Physical Intelligence — From Edge to Collective Intelligence — For a Smarter Real World*
 
 **Many Robots · One Intelligence · A Smarter Tomorrow**
